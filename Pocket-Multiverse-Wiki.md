@@ -1,4 +1,4 @@
-INTRODUCTION - Welcome to the Pocket Multiverse!
+### INTRODUCTION - Welcome to the Pocket Multiverse!
 
 Some theories about our universe describe it not as an infinite 3D space, but as a finite 3D manifold wrapped around some 4D shape, so that our universe is simply the expressed surface of the other space. This is often imagined to be spherical, giving a smooth curvature to space, such that if space was a constant shape and size, and if you traveled in any direction for long enough (like, a VERY large number of lightyears), you would eventually come back to exactly the point you started at, approaching it from the opposite direction.
 
@@ -11,6 +11,6 @@ Pocket Multiverse is intended to be just what it is described as - a collection 
 So, hop in your little ship and blast off for a little bit of brain-bending fun!
 
 
-CURRENT STATE OF THE PROJECT
+### CURRENT STATE OF THE PROJECT
 
 Pocket Multiverse is currently in very early development stages, working out the basic math for bent space and ray tracing along it, and starting on the code to lay out the structure of the simulation engine. Whether or not the game side ever gets completed is up in the air, but we hope to make great inroads in the simulation side of things at least, creating an interesting proof of concept. Contact us if you're interested in working on the project!
